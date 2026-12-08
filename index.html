@@ -18,18 +18,18 @@
 
         <img id="background" src="images/room1.jpg" alt="Christmas room">
 
-        <!-- Gift boxes -->
+        <!-- gift boxes -->
 
         <button class="gift" id="gift1" onclick="openGift(1)" aria-label="First gift"></button>
         <button class="gift" id="gift2" onclick="openGift(2)" aria-label="Second gift" disabled></button>
         <button class="gift" id="gift3" onclick="openGift(3)" aria-label="Third gift" disabled></button>
         <button class="gift" id="gift4" onclick="openGift(4)" aria-label="Fourth gift" disabled></button>
 
-        <!-- Flashlight -->
+        <!-- flashlight -->
 
         <div id="darkness"></div>
 
-        <!-- Gift cards -->
+        <!-- gift cards -->
 
         <div id="popup" hidden>
 
@@ -37,7 +37,7 @@
 
             <p id="cardText"></p>
 
-            <!-- Gift 1: Memories -->
+            <!-- gift 1, memories -->
 
             <div id="memories" hidden>
 
@@ -58,7 +58,7 @@
 
             </div>
 
-            <!-- Gift 2: Fireplace -->
+            <!-- gift 2, fireplace -->
 
             <div id="fireplace" hidden>
 
@@ -68,7 +68,7 @@
 
             </div>
 
-            <!-- Gift 3: Heart -->
+            <!-- gift 3, heart -->
 
             <div id="love" hidden>
 
@@ -82,13 +82,13 @@
 
         </div>
 
-        <!-- Gift 4: Stars -->
+        <!-- gift 4, stars -->
 
         <button class="star" id="star1" onclick="collectStar(this)" aria-label="First star" hidden>★</button>
         <button class="star" id="star2" onclick="collectStar(this)" aria-label="Second star" hidden>★</button>
         <button class="star" id="star3" onclick="collectStar(this)" aria-label="Third star" hidden>★</button>
 
-        <!-- Christmas wish -->
+        <!-- wish -->
 
         <div id="wish" hidden>
 
@@ -105,10 +105,6 @@
     </div>
 
     <p id="progress">0 / 4 gifts opened</p>
-
-    <button id="restart" onclick="location.reload()" hidden>
-        Play Again
-    </button>
 
     <script src="script.js"></script>
 
