@@ -21,7 +21,7 @@ button {
     font-family: inherit;
 }
 
-/* Fullscreen room */
+/* fullscreen */
 
 #room {
     position: fixed;
@@ -34,7 +34,7 @@ button {
     object-fit: fill;
 }
 
-/* Heading and progress */
+/* heading, progress */
 
 #title, #hint, #progress {
     position: absolute;
@@ -62,7 +62,7 @@ button {
     letter-spacing: 2px;
 }
 
-/* Gift boxes */
+/* gift boxes */
 
 .gift {
     position: absolute;
@@ -81,7 +81,7 @@ button {
 #gift3 { left: 52%; }
 #gift4 { left: 70%; }
 
-/* Flashlight */
+/* flashlight */
 
 #darkness {
     position: absolute;
@@ -96,7 +96,7 @@ button {
     z-index: 10;
 }
 
-/* Pop-up cards */
+/* pop-up cards */
 
 #popup, #wish {
     position: absolute;
@@ -125,7 +125,7 @@ h2 {
     line-height: 1.6;
 }
 
-/* Memories */
+/* memories */
 
 #memories {
     display: flex;
@@ -157,7 +157,7 @@ h2 {
     transform: scale(0.9);
 }
 
-/* Fireplace and heart */
+/* fireplace, heart */
 
 #fire, #heart {
     font-size: 100px;
@@ -203,7 +203,7 @@ h2 {
     background: #df7373;
 }
 
-/* Floating stars */
+/* floating stars */
 
 .star {
     position: absolute;
@@ -222,7 +222,7 @@ h2 {
 
 .star:hover { color: white; }
 
-/* Christmas wish */
+/* christmas wish */
 
 #wish input {
     width: 100%;
@@ -231,22 +231,14 @@ h2 {
     font-size: 16px;
 }
 
-#wish button, #restart {
+#wish button {
     padding: 12px 25px;
     background: #e3c58b;
     border: none;
     border-radius: 25px;
 }
 
-#restart {
-    position: absolute;
-    bottom: 8%;
-    left: 50%;
-    transform: translateX(-50%);
-    z-index: 30;
-}
-
-/* Animations */
+/* animations */
 
 @keyframes float {
     50% { transform: translateY(-15px); }
@@ -260,12 +252,4 @@ h2 {
 @keyframes fadeIn {
     from { opacity: 0; }
     to { opacity: 1; }
-}
-
-/* Mobile */
-
-@media (max-width: 600px) {
-    #hint { font-size: 14px; }
-    #popup, #wish { padding: 20px; }
-    .photo { width: 80px; }
 }
