@@ -209,10 +209,10 @@ function makeWish() {
 
 // bgm
 
-const bgm = document.getElementById("bgm");
+const bgm = get("bgm");
 
-bgm.volume = 0.3;
+bgm.volume = 0.5;
 
 document.addEventListener("click", function() {
-    bgm.play().catch(function() {});
-}, { once: true });
+    bgm.play();
+});
