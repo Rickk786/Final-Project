@@ -1,4 +1,3 @@
-
 let stage = 1;
 let photos = 0;
 let stars = 0;
@@ -72,6 +71,11 @@ function openGift(number) {
 // next stage
 
 function finishGift() {
+
+    // bell
+
+    get("bell").currentTime = 0;
+    get("bell").play().catch(function() {});
 
     popup.hidden = true;
     get("gift" + stage).disabled = true;
@@ -212,10 +216,3 @@ bgm.volume = 0.3;
 document.addEventListener("click", function() {
     bgm.play().catch(function() {});
 }, { once: true });
-
-// bell
-
-function finishGift() {
-
-    get("bell").currentTime = 0;
-    get("bell").play();
