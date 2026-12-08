@@ -6,7 +6,6 @@ let holding = 0;
 let timer;
 let busy = false;
 
-// Shorter way to select HTML elements
 
 function get(id) {
     return document.getElementById(id);
@@ -18,7 +17,7 @@ const popup = get("popup");
 const heart = get("heart");
 const fill = get("fill");
 
-// Flashlight
+// flashlight
 
 function moveLight(event) {
     let position = room.getBoundingClientRect();
@@ -30,7 +29,7 @@ function moveLight(event) {
 room.addEventListener("pointermove", moveLight);
 room.addEventListener("pointerdown", moveLight);
 
-// Card content
+// card 
 
 const cards = ["memories", "fireplace", "love"];
 
@@ -46,7 +45,7 @@ const cardTexts = [
     "Hold the heart for three seconds."
 ];
 
-// Open gift
+// open gift
 
 function openGift(number) {
 
@@ -70,7 +69,7 @@ function openGift(number) {
     }
 }
 
-// Move to the next stage
+// next stage
 
 function finishGift() {
 
@@ -103,14 +102,14 @@ function finishGift() {
     }
 }
 
-// Complete a card
+// complete a card
 
 function completeCard(message) {
     get("cardText").textContent = message;
     setTimeout(finishGift, 1500);
 }
 
-// Gift 1 - Collect photographs
+// gift 1, collect photographs
 
 function collectPhoto(photo) {
     photo.classList.add("collected");
@@ -124,7 +123,7 @@ function collectPhoto(photo) {
     }
 }
 
-// Gift 2 - Light fireplace
+// gift 2, light fireplace
 
 function lightFire() {
     get("fire").textContent = "🔥";
@@ -134,7 +133,7 @@ function lightFire() {
     completeCard("A little warmth makes all the difference.");
 }
 
-// Gift 3 - Hold the heart
+// gift 3, hold the heart
 
 function startHolding() {
 
@@ -181,7 +180,7 @@ heart.addEventListener("keydown", event => {
 heart.addEventListener("keyup", stopHolding);
 heart.addEventListener("blur", stopHolding);
 
-// Gift 4 - Collect stars
+// gift 4, collect stars
 
 function collectStar(star) {
     star.hidden = true;
@@ -192,7 +191,7 @@ function collectStar(star) {
     if (stars === 3) finishGift();
 }
 
-// Christmas wish
+// christmas wish
 
 function makeWish() {
     let wish = get("wishInput").value;
@@ -202,5 +201,4 @@ function makeWish() {
     get("wish").hidden = true;
     get("title").textContent = "Merry Christmas!";
     get("hint").textContent = "May your wish come true: " + wish;
-    get("restart").hidden = false;
 }
