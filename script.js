@@ -202,3 +202,20 @@ function makeWish() {
     get("title").textContent = "Merry Christmas!";
     get("hint").textContent = "May your wish come true: " + wish;
 }
+
+// bgm
+
+const bgm = document.getElementById("bgm");
+
+bgm.volume = 0.3;
+
+document.addEventListener("click", function() {
+    bgm.play().catch(function() {});
+}, { once: true });
+
+// bell
+
+function finishGift() {
+
+    get("bell").currentTime = 0;
+    get("bell").play();
